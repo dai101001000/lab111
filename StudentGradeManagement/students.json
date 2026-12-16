@@ -1,0 +1,20 @@
+[
+    {
+        "id": "1",
+        "name": "Dang Binh Dai",
+        "math": 10.0,
+        "python": 9.0,
+        "english": 8.0,
+        "average": 9.0,
+        "classification": "Giỏi"
+    },
+    {
+        "id": "2",
+        "name": "Dang A",
+        "math": 10.0,
+        "python": 10.0,
+        "english": 10.0,
+        "average": 10.0,
+        "classification": "Giỏi"
+    }
+]
